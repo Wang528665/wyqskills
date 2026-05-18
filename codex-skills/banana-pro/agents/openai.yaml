@@ -1,0 +1,4 @@
+interface:
+  display_name: "Banana Pro"
+  short_description: "Generate Banana Pro images through OpenRouter"
+  default_prompt: "Use $yingshichutu to generate a Banana Pro image through OpenRouter."

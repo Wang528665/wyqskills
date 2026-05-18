@@ -1,0 +1,6 @@
+UE/
+__pycache__/
+*.pyc
+.env
+openrouter.key
+.DS_Store
