@@ -1,0 +1,4 @@
+interface:
+  display_name: "URL Relay"
+  short_description: "Upload local media to a public URL"
+  default_prompt: "Use $url-relay to upload a local file and return a public URL."
